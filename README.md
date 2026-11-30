@@ -6,15 +6,19 @@ free. no account, no ads, no tracking, no internet permission — nothing leaves
 
 ## download
 
-[openeye-5.1.0.apk](https://github.com/dharma-labs/openeye-releases/releases/latest/download/openeye-5.1.0.apk)
+[openeye-5.2.0.apk](https://github.com/dharma-labs/openeye-releases/releases/latest/download/openeye-5.2.0.apk)
 
 1. tap the link, download the file
 2. open it. android will say "for your security" — tap **settings** → **allow from this source**, then go back and install
 3. open the app and walk through the three screens
 
+5.2.0 keeps payment, banking and identity apps off screen entirely: while one of them is
+open, openeye draws nothing over it, reads nothing of it and sends no back key. that is a deny
+list in the code, not a setting.
+
 requires android 8.0 or newer. about 1.6 mb.
 
-sha256 of the apk: `f21c07134601bc33197fdd689b77b16b6993c96fcf74e72c197bcd9d737b1f78`
+sha256 of the apk: `7b5532b2147b9bf714310979f9373e3e7d49c367b831d58888580ac541f00dd8`
 
 **if you already have an older openeye, uninstall it first.** 5.1.0 changed the app id, so android
 sees it as a different app: installing it next to 4.x or 5.0.0 gives you two icons, not an update.
@@ -86,7 +90,7 @@ recipe are all in there, so nothing about this app has to be taken on trust.
 
 ## build
 
-version `5.1.0` · build by dharmendra · signed with a release key, so future updates install over this one without uninstalling.
+version `5.2.0` · build by dharmendra · signed with the same release key as 5.1.0, so this updates an existing install in place — no uninstall, no lost settings.
 
 5.1.0 is the release cut: the app id moved to `io.github.dharma_labs.openeye`, the source went public
 under GPL-3.0, and onboarding and the feed interrupt were re-laid out so they fit one screen each.
